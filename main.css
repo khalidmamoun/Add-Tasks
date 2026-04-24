@@ -1,0 +1,103 @@
+body {
+font-family: Arial, sans-serif;
+background-image: url(/images/black-background-with-colored-lines-black-background_994023-93765.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+display: flex;
+justify-content: center; /* محاذاة أفقية */
+align-items: center;     /* محاذاة رأسية */
+padding-top: 100px;
+}
+
+
+
+
+
+.todo {
+    background-color: rgba(255, 0, 0, 0.253);
+    width: 700px;
+    padding: 100px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+.todo h1 {
+color: white;
+border: 1px solid red;
+border-radius: 5px;
+padding: 5px;
+
+}
+
+
+.todoContainer {
+    display: flex;
+    gap: 10px;
+
+}
+
+.todoContainer input {
+    flex: 1;
+    outline: none;
+    border-radius: 5px;
+border: 1px solid red;
+padding: 10px ;
+background: rgba(255, 255, 255, 0.075);
+color: white;
+font-size: 20px;
+}
+.todoContainer input::placeholder{
+    color: rgba(255, 255, 255, 0.356)
+}
+
+.todoContainer button {
+    background: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    width: fit-content;
+    border: 1px solid red;
+    cursor: pointer;
+
+}
+
+ul {
+    list-style: none; /* نشيل النقط */
+    padding: 15px 0;
+    border-radius: 10px;
+flex: 1;
+}
+ul li 
+{   
+ display: flex;
+justify-content: space-between;
+align-items: center ; 
+color: white;
+border: 1px solid rgb(128, 0, 0);
+border-radius: 5px ;
+margin: 10px ;
+padding-left: 10px;
+}
+
+ul li button 
+{
+background: red;
+color: white;
+font-weight: bold;
+border-radius: 5px;
+border: 1px solid red;
+cursor: pointer;
+margin: 10px 13px;
+padding: 5px 10px;
+transition: 0.2s ease-in-out;
+
+}
+
+
+
+ul li button:hover {
+    background: rgba(255, 0, 0, 0.747);
+
+}
